@@ -21,3 +21,16 @@
   .resume p, .resume span { font-size: 9.5pt; line-height: 1.4 }
   .resume section > div.flex { flex-direction: row; gap: 12pt }
 }
+.cv-frame { border: 1px solid var(--neutral-200); border-radius: 8px; background: var(--neutral-100) }
+.cv-sheet { width: max-content; box-shadow: 0 1px 5px #0001 }
+.cv-sheet canvas { max-width: none }
+@media print {
+  body:has(.cv-pdf) nav, body:has(.cv-pdf) footer { display: none }
+  body:has(.cv-pdf) { background: white }
+  main:has(.cv-pdf), .cv-pdf, .cv-frame { padding: 0; margin: 0; max-width: none; border: 0; overflow: visible }
+  .cv-frame .react-pdf__Document { display: block }
+  .cv-sheet { break-inside: avoid; width: 100%; box-shadow: none }
+  .cv-sheet + .cv-sheet { break-before: page }
+  .cv-sheet canvas { width: 100% !important; height: auto !important }
+  .cv-sheet .textLayer, .cv-sheet .annotationLayer { display: none }
+}

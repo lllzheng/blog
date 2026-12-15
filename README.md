@@ -13,13 +13,14 @@
 | 文章 | 在 `content/posts.json` 增加记录，在 `content/posts/` 添加同名 Markdown，附件放在 `public/posts/<slug>/` |
 | 经历 | `content/experience.json` 同时维护中英文职位、机构、地点、报告、技能和爱好 |
 | 教学 | `content/teaching.toml` 和 `content_zh/teaching.toml` |
-| 简历 | 自动汇总经历、教学、研究方向、联系方式和第一作者论文，可打印或保存为 PDF |
+| 简历 PDF | 替换 `public/cv.pdf` 后推送即可。只提交确认可以公开的文件，页数和缓存版本会自动更新 |
+| 网页版简历 | 共用经历、教学、研究方向、联系方式和第一作者论文，支持中英文及打印 |
 
 在 Markdown 中使用 `/posts/<slug>/文件名` 引用站内附件。构建时会加上站点目录。文章列表采用索引顺序，未注明日期的历史文章保留空日期。
 
 ## 本地运行和测试
 
-使用 Node.js 22。在项目根目录运行以下命令，开启开发服务后访问 [本地首页](http://localhost:3000/blog/)。
+使用 Node.js 22.13 或更高版本。在项目根目录运行以下命令，开启开发服务后访问 [本地首页](http://localhost:3000/blog/)。
 
 ```sh
 npm ci
