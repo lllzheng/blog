@@ -1,0 +1,4 @@
+type = "publication"
+title = "Publications"
+description = "✉ denotes a corresponding author."
+source = "publications.bib"

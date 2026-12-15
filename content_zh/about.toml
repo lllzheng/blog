@@ -1,0 +1,23 @@
+type = "about"
+title = "About"
+
+[profile]
+research_interests = [
+  "具身智能",
+  "机器人控制",
+  "强化学习",
+  "数据驱动机器人学"
+]
+
+[[sections]]
+id = "bio"
+type = "markdown"
+source = "bio.md"
+title = "个人简介"
+
+[[sections]]
+id = "papers"
+type = "publications"
+title = "近期论文"
+filter = "all"
+limit = 3

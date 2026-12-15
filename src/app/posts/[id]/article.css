@@ -1,0 +1,17 @@
+.reading { margin-top: 2rem; font-size: 1.03rem; line-height: 1.9; overflow-wrap:anywhere; color:var(--neutral-700) }
+.reading h2, .reading h3, .reading h4 { color:var(--primary); font-weight:650; margin:1.8em 0 .6em; line-height:1.5 }
+.reading h2 {font-size:1.45rem}
+.reading h3 {font-size:1.2rem}
+.reading p, .reading pre, .reading blockquote, .reading table, .reading ul, .reading ol {margin:1em 0}
+.reading ul { list-style:disc; padding-left:1.5em }
+.reading ol { list-style:decimal; padding-left:1.5em }
+.reading li {margin:.4em 0}
+.reading a {color:var(--accent);text-decoration:underline;text-underline-offset:.18em}
+.reading :not(pre)>code {background:var(--neutral-100);padding:.1rem .28rem;border-radius:.3rem;font-size:.9em}
+.reading pre {background:#142033;color:#f0f4f8;overflow:auto;padding:1.1rem;border-radius:.6rem;font-size:.875rem;line-height:1.65}
+.reading blockquote {border-left:3px solid var(--accent);padding-left:1rem}
+.reading img {margin:1rem auto;max-width:100%;height:auto;background:white}
+.reading table {display:block;overflow-x:auto;border-collapse:collapse;font-size:.94rem}
+.reading td, .reading th {padding:.5rem .85rem;border:1px solid var(--neutral-200);min-width:7rem}
+.reading th {background:var(--neutral-100)}
+.reading hr {border-color:var(--neutral-200);margin:2rem 0}

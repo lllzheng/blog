@@ -1,0 +1,28 @@
+[author]
+name = "郑立"
+title = "研究员"
+institution = "华为诺亚方舟实验室"
+
+[[navigation]]
+title = "关于"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "论文"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "博客"
+type = "link"
+target = "posts"
+href = "/posts"
+
+[[navigation]]
+title = "经历"
+type = "link"
+target = "experience"
+href = "/experience"

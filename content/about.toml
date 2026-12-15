@@ -1,0 +1,23 @@
+type = "about"
+title = "About"
+
+[profile]
+research_interests = [
+  "Embodied AI",
+  "Robot Control",
+  "Reinforcement Learning",
+  "Data-driven Robotics"
+]
+
+[[sections]]
+id = "bio"
+type = "markdown"
+source = "bio.md"
+title = "About"
+
+[[sections]]
+id = "papers"
+type = "publications"
+title = "Recent Publications"
+filter = "all"
+limit = 3

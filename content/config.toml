@@ -1,0 +1,61 @@
+[site]
+title = "Li Zheng"
+description = "Li Zheng 郑立 · Embodied AI, robot control, reinforcement learning and data-driven robotics."
+favicon = "/icon.png"
+
+[author]
+name = "Li Zheng"
+title = "Researcher"
+institution = "Huawei Noah’s Ark Lab"
+avatar = "/avatar.jpg"
+
+[social]
+emails = [
+  "lz475815@gmail.com",
+  "zlsy@mail.ustc.edu.cn"
+]
+github = "https://github.com/lllzheng"
+google_scholar = "https://scholar.google.com.hk/citations?user=5CLobYcAAAAJ&hl"
+x = "https://x.com/lllzheng_x"
+bilibili = "https://space.bilibili.com/47162069?spm_id_from=333.1007.0.0"
+zhihu = "https://www.zhihu.com/people/zheng-li-26-99"
+
+[features]
+enable_likes = false
+enable_one_page_mode = false
+
+[i18n]
+enabled = true
+locales = ["en", "zh"]
+default_locale = "en"
+mode = "auto"
+persist = true
+switcher = true
+
+[i18n.labels]
+zh = "中文"
+en = "English"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "Blog"
+type = "link"
+target = "posts"
+href = "/posts"
+
+[[navigation]]
+title = "Experience"
+type = "link"
+target = "experience"
+href = "/experience"
