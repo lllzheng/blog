@@ -1,0 +1,8 @@
+type = "card"
+title = "Teaching"
+
+[[items]]
+title = "University of Science and Technology of China"
+subtitle = "Outstanding Teaching Assistant"
+content = "Courses supported as a teaching assistant"
+tags = ["Mechanical Design", "Fundamentals of Electrical Engineering A", "Fundamentals of Electrical Engineering B"]

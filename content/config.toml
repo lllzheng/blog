@@ -49,6 +49,12 @@ target = "publications"
 href = "/publications"
 
 [[navigation]]
+title = "Teaching"
+type = "page"
+target = "teaching"
+href = "/teaching"
+
+[[navigation]]
 title = "Blog"
 type = "link"
 target = "posts"
@@ -59,3 +65,9 @@ title = "Experience"
 type = "link"
 target = "experience"
 href = "/experience"
+
+[[navigation]]
+title = "CV"
+type = "link"
+target = "cv"
+href = "/cv"

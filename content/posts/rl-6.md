@@ -1,6 +1,6 @@
 # Deep Deterministic Policy Gradient（DDPG）
 
-
+![DDPG · 图 1](/posts/figures/rl/DDPG/ddpg4.png)
 
 * Google DeepMind 提出的一种使用 Actor Critic 结构, 但是输出的不是行为的概率, 而是具体的行为, 用于连续动作 (continuous action) 的预测。 DDPG 结合了之前获得成功的 DQN 结构, 提高了 Actor Critic 的稳定性和收敛性。
 
@@ -8,17 +8,17 @@
 
 * **```Actor```**：它的前半部分```grad[Q]```是从```Critic```来的, 这是在说: 这次```Actor```的动作要怎么移动, 才能获得更大的```Q```, 而后半部分```grad[μ]```是从```Actor```来的, 这是在说:```Actor```要怎么样修改自身参数, 使得```Actor```更有可能做这个动作。 所以两者合起来就是在说:```Actor```要朝着更有可能获取大```Q```的方向修改动作参数了。
 
+![DDPG · 图 2](/posts/figures/rl/DDPG/ddpg5.png)
 
 * **```Critic```**：借鉴了```DQN```和```Double Q learning```的方式, 有两个计算```Q```的神经网络, ```Q_target```中依据下一状态, 用```Actor```来选择动作, 而这时的```Actor```也是一个```Actor_target```(有着 Actor 很久之前的参数)。 使用这种方法获得的```Q_target```能像```DQN```那样切断相关性, 提高收敛性。
 
-
+![DDPG · 图 3](/posts/figures/rl/DDPG/ddpg6.png)
 
 ## DDPG整体算法
 
-
+![DDPG · 图 4](/posts/figures/rl/DDPG/ddpg7.png)
 
 *  Actor 在运用 Policy Gradient 的方法进行 Gradient ascent 的时候, 由 Critic 来告诉他, 这次的 Gradient ascent 是不是一次正确的 ascent, 如果这次的得分不好, 那么就不要 ascent 那么多。
-
 
 ```python
 """
@@ -42,7 +42,6 @@ import numpy as np
 import gym
 import time
 
-
 #####################  hyper parameters  ####################
 
 MAX_EPISODES = 200
@@ -57,9 +56,7 @@ BATCH_SIZE = 32
 RENDER = False
 ENV_NAME = 'Pendulum-v0'
 
-
 ###############################  DDPG  ####################################
-
 
 class DDPG(object):
     def __init__(self, a_dim, s_dim, a_bound,):
@@ -131,7 +128,6 @@ class DDPG(object):
             b1 = tf.get_variable('b1', [1, n_l1], trainable=trainable)
             net = tf.nn.relu(tf.matmul(s, w1_s) + tf.matmul(a, w1_a) + b1)
             return tf.layers.dense(net, 1, trainable=trainable)  # Q(s,a)
-
 
 ###############################  training  ####################################
 

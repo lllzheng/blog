@@ -17,3 +17,5 @@
 1.找到CoppeliaSim安装位置（例如：/opt/CoppeliaSimo_Edu_V4_2_0_Ubuntu20_04）
 2.打开system 文件夹下usrset.txt文件，将变量“ highhandedness”的值更改为2
 3.重启CoppeliaSim
+
+![Windows/Ubuntu22.04 解决CoppeliaSim界面字体过小问题 · 图 1](/posts/figures/coppeliasim.png)

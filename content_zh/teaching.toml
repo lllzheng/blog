@@ -1,0 +1,8 @@
+type = "card"
+title = "教学"
+
+[[items]]
+title = "中国科学技术大学"
+subtitle = "优秀助教"
+content = "担任以下课程的助教。"
+tags = ["机械设计", "电工基础 A", "电工基础 B"]

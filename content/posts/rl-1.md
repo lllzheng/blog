@@ -1,12 +1,12 @@
 ## QLearning 决策
 
-
+![Q-Learning · 图 1](/posts/figures/rl/Q-Learning/q2.png)
 
 * 学习完成后，根据当前状态在Q值表中的***最大***Q值来选取动作
 
 ## QLearning更新
 
-
+![Q-Learning · 图 2](/posts/figures/rl/Q-Learning/q3.png)
 
 * **更新Q值表**：通过计算现实Q值和估计Q值的差距来更新
 * **现实Q值**：通过***想象***在下个状态选择的Q值（***max***）乘上衰减系数，并加上到达下个状态的奖励作为现实Q值（off-policy）
@@ -14,7 +14,7 @@
 
 ## QLearning整体算法
 
-
+![Q-Learning · 图 3](/posts/figures/rl/Q-Learning/q4.png)
 
 * **迷人之处**：在```Q(s1, a2)```现实中, 也包含了一个```Q(s2)```的最大估计值，将对下一步的衰减的最大估计和当前所得到的奖励当成这一步的现实Q值。
 * **Epsilon greedy**：是用在决策上的一种策略, 比如 epsilon = 0.9 时, 就说明有90% 的情况我会按照 Q 表的最优值选择行为, 10% 的时间使用随机选行为。

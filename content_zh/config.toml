@@ -1,3 +1,6 @@
+[site]
+title = "郑立"
+
 [author]
 name = "郑立"
 title = "研究员"
@@ -16,6 +19,12 @@ target = "publications"
 href = "/publications"
 
 [[navigation]]
+title = "教学"
+type = "page"
+target = "teaching"
+href = "/teaching"
+
+[[navigation]]
 title = "博客"
 type = "link"
 target = "posts"
@@ -26,3 +35,9 @@ title = "经历"
 type = "link"
 target = "experience"
 href = "/experience"
+
+[[navigation]]
+title = "简历"
+type = "link"
+target = "cv"
+href = "/cv"

@@ -7,7 +7,10 @@
       "company_logo": "",
       "location": "China",
       "date_start": "2025-06-30",
-      "date_end": ""
+      "date_end": "",
+      "company_zh": "华为诺亚方舟实验室",
+      "title_zh": "研究员",
+      "location_zh": "中国"
     },
     {
       "title": "Research Intern",
@@ -16,7 +19,10 @@
       "company_logo": "",
       "location": "China",
       "date_start": "2024-03-01",
-      "date_end": "2024-06-20"
+      "date_end": "2024-06-20",
+      "company_zh": "腾讯机器人实验室",
+      "title_zh": "研究实习生",
+      "location_zh": "中国"
     },
     {
       "title": "PhD Student",
@@ -26,7 +32,10 @@
       "location": "China",
       "date_start": "2020-09-01",
       "date_end": "2025-06-20",
-      "course": "PhD in Electronic Information"
+      "course": "PhD in Electronic Information",
+      "company_zh": "中国科学技术大学",
+      "title_zh": "电子信息博士",
+      "location_zh": "中国"
     },
     {
       "title": "BSc Student",
@@ -36,7 +45,10 @@
       "location": "China",
       "date_start": "2016-09-01",
       "date_end": "2020-06-30",
-      "course": "BSc in Marine Technology"
+      "course": "BSc in Marine Technology",
+      "company_zh": "大连理工大学",
+      "title_zh": "海洋技术学士",
+      "location_zh": "中国"
     }
   ],
   "skills": [
@@ -48,23 +60,27 @@
           "description": "",
           "percent": 80,
           "icon": "python",
-          "icon_pack": "fab"
+          "icon_pack": "fab",
+          "name_zh": "Python 编程"
         },
         {
           "name": "Data Science",
           "description": "",
           "percent": 100,
           "icon": "chart-line",
-          "icon_pack": "fas"
+          "icon_pack": "fas",
+          "name_zh": "数据科学"
         },
         {
           "name": "SQL",
           "description": "",
           "percent": 40,
           "icon": "database",
-          "icon_pack": "fas"
+          "icon_pack": "fas",
+          "name_zh": "SQL 查询"
         }
-      ]
+      ],
+      "name_zh": "专业技能"
     },
     {
       "name": "Hobbies",
@@ -76,23 +92,34 @@
           "description": "",
           "percent": 60,
           "icon": "person-hiking",
-          "icon_pack": "fas"
+          "icon_pack": "fas",
+          "name_zh": "徒步"
         },
         {
           "name": "Cats",
           "description": "",
           "percent": 100,
           "icon": "cat",
-          "icon_pack": "fas"
+          "icon_pack": "fas",
+          "name_zh": "猫"
         },
         {
           "name": "Photography",
           "description": "",
           "percent": 80,
           "icon": "camera-retro",
-          "icon_pack": "fas"
+          "icon_pack": "fas",
+          "name_zh": "摄影"
         }
-      ]
+      ],
+      "name_zh": "兴趣爱好"
     }
-  ]
+  ],
+  "talk": {
+    "url": "http://www.robio2023.org/",
+    "title": "Forum on Autonomous Navigation and Manipulation",
+    "title_zh": "自主导航与操作论坛",
+    "conference": "2023 IEEE International Conference on Robotics and Biomimetics",
+    "conference_zh": "2023 年机器人与仿生学国际会议"
+  }
 }

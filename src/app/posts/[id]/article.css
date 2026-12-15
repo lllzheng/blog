@@ -15,3 +15,10 @@
 .reading td, .reading th {padding:.5rem .85rem;border:1px solid var(--neutral-200);min-width:7rem}
 .reading th {background:var(--neutral-100)}
 .reading hr {border-color:var(--neutral-200);margin:2rem 0}
+
+/* 原文并排的对照图可点开查看原图，小屏幕上按顺序展开。 */
+@media (min-width: 640px) {
+  .reading p:has(> a + a > img) { display:flex; gap:.5rem; align-items:center }
+  .reading p:has(> a + a > img) > a { flex:1; min-width:0 }
+  .reading p:has(> a + a > img) img { margin:0 }
+}

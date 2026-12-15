@@ -2,11 +2,11 @@
 
 * 一句话概括```PPO```: OpenAI 提出的一种解决```Policy Gradient```不好确定```Learning rate```(或者```Step size```) 的问题。 因为如果```step size```过大, 学出来的```Policy```会一直乱动, 不会收敛, 但如果```Step Size```太小, 对于完成训练, 我们会等到绝望。 ```PPO```利用```New Policy```和```Old Policy```的比例, 限制了```New Policy```的更新幅度, 让```Policy Gradient```对稍微大点的```Step size```不那么敏感。
 
-
 ## PPO整体算法
 
+![PPO · 图 1](/posts/figures/rl/PPO/ppo2.png)
 
-
+![PPO · 图 2](/posts/figures/rl/PPO/ppo3.png)
 
 * ```PPO```是一套```Actor-Critic```结构, ```Actor```想最大化```J_PPO```, ```Critic```想最小化```L_BL```。```Critic```的```loss```好说, 就是减小```TD error```。而```Actor```的就是在```old Policy```上根据```Advantage (TD error)```修改```new Policy```, ```advantage```大的时候, 修改幅度大, 让```new Policy```更可能发生。而且他们附加了一个```KL Penalty```(惩罚项), 简单来说, 如果```new Policy```和 ```old Policy```差太多, 那```KL divergence```也越大。
 
@@ -45,7 +45,6 @@ METHOD = [
     dict(name='kl_pen', kl_target=0.01, lam=0.5),   # KL penalty
     dict(name='clip', epsilon=0.2),                 # Clipped surrogate objective, find this is better
 ][1]        # choose the method for optimization
-
 
 class PPO(object):
 

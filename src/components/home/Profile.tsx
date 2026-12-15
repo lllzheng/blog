@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Github, GraduationCap, Mail, TvMinimal } from 'lucide-react';
+import { Github, GraduationCap, Mail } from 'lucide-react';
 import { asset } from '@/lib/asset';
 import type { SiteConfig } from '@/lib/config';
 import { useMessages } from '@/lib/i18n/useMessages';
@@ -24,7 +24,8 @@ export default function Profile({ author, social, researchInterests }: ProfilePr
     ['Google Scholar', social.google_scholar, <GraduationCap key="scholar" size={23} />],
     ['GitHub', social.github, <Github key="github" size={20} />],
     ['X', social.x, '𝕏'],
-    ['Bilibili', social.bilibili, <TvMinimal key="bilibili" size={20} />],
+    ['Bilibili', social.bilibili, <span key="bilibili" aria-hidden="true" className="size-6 bg-current"
+      style={{ mask: `url("${asset('/bilibili.svg')}") center / contain no-repeat` }} />],
     ['知乎', social.zhihu, '知'],
   ] as const;
   const iconClass = 'inline-flex h-9 w-9 items-center justify-center rounded-lg text-neutral-600 hover:text-accent hover:bg-accent/10 text-lg transition-colors cursor-pointer';

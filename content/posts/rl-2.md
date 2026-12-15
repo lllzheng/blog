@@ -1,12 +1,12 @@
 ## Sarsa 决策
 
-
+![Sarsa · 图 1](/posts/figures/rl/Sarsa/s2.png)
 
 * 学习完成后，根据当前状态在Q值表中的***最大***Q值来选取动作
 
 ## Sarsa更新
 
-
+![Sarsa · 图 2](/posts/figures/rl/Sarsa/s3.png)
 
 * **更新Q值表**：通过计算现实Q值和估计Q值的差距来更新
 * **现实Q值**：估算的动作也是接下来要做的动作（on-policy）
@@ -14,10 +14,9 @@
 
 ## Sarsa整体算法
 
-
+![Sarsa · 图 3](/posts/figures/rl/Sarsa/s4.png)
 
 * **不同之处**：Sarsa是说到做到型，所以称为on-policy，在线学习，学着自己在做的事情。而Q-learning 是说到但并不一定做到，所以称为Off-policy，离线学习。
-
 
 ## 代码
 
@@ -31,7 +30,6 @@ View more on my tutorial page: https://morvanzhou.github.io/tutorials/
 
 import numpy as np
 import pandas as pd
-
 
 class RL(object):
     def __init__(self, action_space, learning_rate=0.01, reward_decay=0.9, e_greedy=0.9):
@@ -69,7 +67,6 @@ class RL(object):
     def learn(self, *args):
         pass
 
-
 # off-policy
 class QLearningTable(RL):
     def __init__(self, actions, learning_rate=0.01, reward_decay=0.9, e_greedy=0.9):
@@ -83,7 +80,6 @@ class QLearningTable(RL):
         else:
             q_target = r  # next state is terminal
         self.q_table.loc[s, a] += self.lr * (q_target - q_predict)  # update
-
 
 # on-policy
 class SarsaTable(RL):
@@ -101,23 +97,21 @@ class SarsaTable(RL):
         self.q_table.loc[s, a] += self.lr * (q_target - q_predict)  # update
 ```
 
-
 # Sarsa(λ)
 
 ## 单步更新 and 回合更新
 
-
-
+![Sarsa · 图 4](/posts/figures/rl/Sarsa/sl2.png)
 
 ## λ取值
 
-
+![Sarsa · 图 5](/posts/figures/rl/Sarsa/sl3.png)
 
 - 当```λ=0```, 就变成了Sarsa的单步更新, 当```λ=1```, 就变成了回合更新, 对所有步更新的力度都是一样。 当```λ=(0,1)```之间, 取值越大, 离宝藏越近的步更新力度越大。
 
 ## Sarsa(λ)整体算法
 
-
+![Sarsa · 图 6](/posts/figures/rl/Sarsa/sl4.png)
 
 ## 代码
 
@@ -131,7 +125,6 @@ View more on my tutorial page: https://morvanzhou.github.io/tutorials/
 
 import numpy as np
 import pandas as pd
-
 
 class RL(object):
     def __init__(self, action_space, learning_rate=0.01, reward_decay=0.9, e_greedy=0.9):
@@ -168,7 +161,6 @@ class RL(object):
 
     def learn(self, *args):
         pass
-
 
 # backward eligibility traces
 class SarsaLambdaTable(RL):

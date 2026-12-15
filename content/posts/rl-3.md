@@ -1,14 +1,15 @@
 ## 神经网络的作用
 
-
+![DQN · 图 1](/posts/figures/rl/DQN/DQN2.png)
 
 * 方式1：将状态和动作当成神经网络的输入, 然后经过神经网络分析后得到动作的 Q 值。
 * 方式2：只输入状态值, 输出所有的动作值, 然后按照 Q-learning 的原则, 直接选择拥有最大值的动作当做下一步要做的动作。
 
 ## 神经网络更新
 
+![DQN · 图 2](/posts/figures/rl/DQN/DQN3.png)
 
-
+![DQN · 图 3](/posts/figures/rl/DQN/DQN4.png)
 
 * **Q估计**：通过```NN```预测出```Q(s2, a1)``` 和```Q(s2,a2)```的值，然后选取```Q估计```中最大值的动作来换取环境中的奖励```reward```。 
 * **Q现实**：通过神经网络分析下一步在```s'```的两个```Q估计```值
@@ -16,16 +17,16 @@
 
 ## DQN 两大利器
 
+![DQN · 图 4](/posts/figures/rl/DQN/DQN5.png)
 
-
+![DQN · 图 5](/posts/figures/rl/DQN/DQN6.png)
 
 * **Experience Replay**：```DQN```有一个记忆库用于学习之前的经历，每次```DQN```更新的时候, 可以随机抽取一些之前的经历进行学习。 随机抽取这种做法打乱了经历之间的相关性, 也使得神经网络更新更有效率。(off-policy)
 * **Fixed Q-targets**：在```DQN```中使用到两个结构相同但参数不同的神经网络, 预测```Q 估计```的神经网络具备最新的参数, 而预测```Q 现实```的神经网络使用的参数则是很久以前的。
 
-
 ## 算法伪代码
 
-
+![DQN · 图 6](/posts/figures/rl/DQN/DQN6.jpg)
 
 对比Q-learning：
 * 记忆库 (用于重复学习)
@@ -48,7 +49,6 @@ import tensorflow as tf
 
 np.random.seed(1)
 tf.set_random_seed(1)
-
 
 # Deep Q Network off-policy
 class DeepQNetwork:
@@ -194,7 +194,6 @@ if __name__ == '__main__':
     DQN = DeepQNetwork(3,4, output_graph=True)
 ```
 
-
 # Double DQN
 
 ## 问题
@@ -206,3 +205,5 @@ if __name__ == '__main__':
 * 两个神经网络: Q_eval (Q估计中的), Q_next (Q现实中的)。
 * 原本的```Q_next = max(Q_next(s', a_all))```。
 * Double DQN 中的```Q_next = Q_next(s', argmax(Q_eval(s', a_all)))```。 也可以表达成下面的式子：
+
+![DQN · 图 7](/posts/figures/rl/DQN/DQN7.png)

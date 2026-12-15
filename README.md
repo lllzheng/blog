@@ -11,7 +11,9 @@
 | 简介和导航 | `content/` 与 `content_zh/` 中的 config.toml、about.toml、bio.md |
 | 论文 | `content/publications.bib` 与 `public/papers/` |
 | 文章 | 在 `content/posts.json` 增加记录，在 `content/posts/` 添加同名 Markdown，附件放在 `public/posts/<slug>/` |
-| 经历 | `content/experience.json` |
+| 经历 | `content/experience.json` 同时维护中英文职位、机构、地点、报告、技能和爱好 |
+| 教学 | `content/teaching.toml` 和 `content_zh/teaching.toml` |
+| 简历 | 自动汇总经历、教学、研究方向、联系方式和第一作者论文，可打印或保存为 PDF |
 
 在 Markdown 中使用 `/posts/<slug>/文件名` 引用站内附件。构建时会加上站点目录。文章列表采用索引顺序，未注明日期的历史文章保留空日期。
 
@@ -45,7 +47,7 @@ git push origin main
 
 已迁移 25 篇公开文章、8 篇论文、个人简介、联系方式、教育与工作经历、报告、技能和爱好。未收录原模板的示例项目、示例幻灯片和未发布草稿。原站的分类已合并到博客筛选。论文展示沿用旧站署名，引用按原论文整理，未在旧站直接发布的手稿链接到公开原仓库。
 
-待补资料包括 15 篇文章的 71 处原始缺图和仅有标题的《更多应用》。没有补写缺失正文或日期。
+已从[早期博客存档](https://github.com/lllzheng/lllzheng.github.io_old/tree/be9227a01367bd9d44c4d01054055fa886113abb/img/blogs)与 [Isaac Lab 文章的历史提交](https://github.com/lllzheng/lllzheng.github.io/commit/63d4958ff0205607de5f8f04f50d3c9e1ecb80ce)恢复 15 篇文章的 71 处缺图，另补回历史版本中的环境组件图。原文重复引用的图片保留在原位置。《更多应用》原文仅有标题。
 
 ## 搜索记录
 
