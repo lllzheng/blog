@@ -36,8 +36,8 @@ export default function Profile({ author, social, researchInterests }: ProfilePr
       <h1 className="font-serif text-primary text-3xl font-bold mt-6">{author.name}
         <span className="ml-3 text-xl font-normal text-neutral-600" title="Zhèng Lì">{zh ? 'Li Zheng' : '郑立'}</span>
       </h1>
-      <p className="mt-2 text-accent font-medium text-lg">{author.title}</p>
-      <a href="https://www.huawei.com/" className="text-neutral-600 hover:text-accent">{author.institution}</a>
+      <p className="mt-2 text-accent font-medium text-lg text-balance">{author.title}</p>
+      <a href={author.institutionUrl} className="text-neutral-600 hover:text-accent">{author.institution}</a>
       <div className="flex justify-center gap-1 mt-4">
         <button className={iconClass} aria-expanded={showEmails} aria-label={messages.profile.email} title={messages.profile.email}
           onClick={() => setShowEmails(!showEmails)}><Mail size={20} /></button>

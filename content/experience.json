@@ -1,13 +1,22 @@
 {
   "experience": [
     {
+      "title": "Senior Expert in Motion Control Algorithms",
+      "company": "ByteDance · Volcengine",
+      "company_url": "https://www.volcengine.com/",
+      "date_start": "2026-01",
+      "date_end": "",
+      "company_zh": "字节跳动火山引擎",
+      "title_zh": "运动控制算法资深专家"
+    },
+    {
       "title": "Researcher",
       "company": "Huawei Noah's Ark Lab",
       "company_url": "http://dev3.noahlab.com.hk/research.html",
       "company_logo": "",
       "location": "China",
       "date_start": "2025-06-30",
-      "date_end": "",
+      "date_end": "2026-01",
       "company_zh": "华为诺亚方舟实验室",
       "title_zh": "研究员",
       "location_zh": "中国"

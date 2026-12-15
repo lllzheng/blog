@@ -16,7 +16,7 @@ export default function Experience() {
           <h2 className="font-semibold text-lg">{item.title}</h2>
           <span className="text-sm text-neutral-600 tabular-nums whitespace-nowrap">{item.period}</span>
         </div>
-        <p className="mt-1 text-neutral-600">{item.url ? <a className="text-accent hover:underline" href={item.url}>{item.company}</a> : item.company} · {item.location}</p>
+        <p className="mt-1 text-neutral-600">{item.url ? <a className="text-accent hover:underline" href={item.url}>{item.company}</a> : item.company}{item.location && ` · ${item.location}`}</p>
       </li>)}
     </ol>
     <h2 className="font-serif font-bold text-2xl mt-10 mb-3">{zh ? '学术报告' : 'Talks'}</h2>

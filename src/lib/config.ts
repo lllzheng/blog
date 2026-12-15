@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { parse } from 'smol-toml';
+import profile from '../../content/experience.json';
 import type { I18nConfig } from '@/types/i18n';
 
 export interface SiteConfig {
@@ -14,6 +15,7 @@ export interface SiteConfig {
     name: string;
     title: string;
     institution: string;
+    institutionUrl: string;
     avatar: string;
   };
   social: {
@@ -107,15 +109,17 @@ export function getConfig(locale?: string): SiteConfig {
   try {
     const baseConfig = getDefaultConfig();
 
-    if (!locale) {
-      return baseConfig;
-    }
+    const language = normalizeLocale(locale || baseConfig.i18n?.default_locale || 'en');
+    const localizedPath = path.join(process.cwd(), `${DEFAULT_CONTENT_DIR}_${language}`, 'config.toml');
+    const config = mergeConfig(baseConfig, readConfigFromPath(localizedPath));
 
-    const normalizedLocale = normalizeLocale(locale);
-    const localizedPath = path.join(process.cwd(), `${DEFAULT_CONTENT_DIR}_${normalizedLocale}`, 'config.toml');
-    const localizedConfig = readConfigFromPath(localizedPath);
-
-    return mergeConfig(baseConfig, localizedConfig);
+    // 首页名片与经历、简历共用现任职位和机构链接。
+    const current = profile.experience.find(item => !item.course && !item.date_end);
+    if (!current) throw new Error('经历中未设置现任职位');
+    config.author.title = language === 'zh' ? current.title_zh : current.title;
+    config.author.institution = language === 'zh' ? current.company_zh : current.company;
+    config.author.institutionUrl = current.company_url;
+    return config;
   } catch (error) {
     console.error('Error loading config:', error);
     throw new Error('Failed to load configuration');
